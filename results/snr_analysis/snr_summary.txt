@@ -1,0 +1,34 @@
+SNR PERFORMANCE ANALYSIS SUMMARY
+==================================================
+
+Overall Performance:
+- Best SNR level: 12 dB (Accuracy: 0.9756)
+- Worst SNR level: 16 dB (Accuracy: 0.9489)
+- Average accuracy: 0.9599
+- Standard deviation: 0.0074
+
+AM Signal Performance:
+- Best AM SNR level: 12 dB (AM Accuracy: 0.9800)
+- Worst AM SNR level: 16 dB (AM Accuracy: 0.9556)
+- Average AM accuracy: 0.9687
+
+Performance Trends:
+- Overall accuracy trend: 0.0001 per dB
+- AM accuracy trend: -0.0002 per dB
+
+Detailed Results:
+SNR -10 dB: Accuracy=0.9600, AM Accuracy=0.9711, Samples=450
+SNR -8 dB: Accuracy=0.9533, AM Accuracy=0.9711, Samples=450
+SNR -6 dB: Accuracy=0.9578, AM Accuracy=0.9689, Samples=450
+SNR -4 dB: Accuracy=0.9511, AM Accuracy=0.9622, Samples=450
+SNR -2 dB: Accuracy=0.9689, AM Accuracy=0.9778, Samples=450
+SNR 0 dB: Accuracy=0.9533, AM Accuracy=0.9644, Samples=450
+SNR 2 dB: Accuracy=0.9578, AM Accuracy=0.9667, Samples=450
+SNR 4 dB: Accuracy=0.9622, AM Accuracy=0.9711, Samples=450
+SNR 6 dB: Accuracy=0.9711, AM Accuracy=0.9756, Samples=450
+SNR 8 dB: Accuracy=0.9600, AM Accuracy=0.9756, Samples=450
+SNR 10 dB: Accuracy=0.9622, AM Accuracy=0.9667, Samples=450
+SNR 12 dB: Accuracy=0.9756, AM Accuracy=0.9800, Samples=450
+SNR 14 dB: Accuracy=0.9600, AM Accuracy=0.9667, Samples=450
+SNR 16 dB: Accuracy=0.9489, AM Accuracy=0.9556, Samples=450
+SNR 18 dB: Accuracy=0.9556, AM Accuracy=0.9578, Samples=450

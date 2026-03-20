@@ -1,0 +1,138 @@
+{
+    "accuracy": 0.9622663259506226,
+    "loss": 0.10628197342157364,
+    "confusion_matrix": [
+        [
+            10722,
+            108,
+            30,
+            695,
+            0,
+            0,
+            0
+        ],
+        [
+            3,
+            3846,
+            1,
+            1,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            3828,
+            23,
+            0,
+            0,
+            0
+        ],
+        [
+            181,
+            29,
+            213,
+            3427,
+            0,
+            2,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            3838,
+            2,
+            12
+        ],
+        [
+            0,
+            5,
+            0,
+            2,
+            0,
+            3845,
+            0
+        ],
+        [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            3850
+        ]
+    ],
+    "classification_report": {
+        "AM_combined": {
+            "precision": 0.9831285530900422,
+            "recall": 0.9279099956728689,
+            "f1-score": 0.9547215172966476,
+            "support": 11555.0
+        },
+        "BPSK_SATCOM": {
+            "precision": 0.9643931795386158,
+            "recall": 0.9987016359387172,
+            "f1-score": 0.9812476081132797,
+            "support": 3851.0
+        },
+        "FMCW_Radar Altimeter": {
+            "precision": 0.9400785854616895,
+            "recall": 0.9940275253180992,
+            "f1-score": 0.9663006436955699,
+            "support": 3851.0
+        },
+        "PULSED_Air-Ground-MTI": {
+            "precision": 0.8261812921890067,
+            "recall": 0.8896677050882659,
+            "f1-score": 0.85675,
+            "support": 3852.0
+        },
+        "PULSED_Airborne-detection": {
+            "precision": 0.9997395154988278,
+            "recall": 0.9963655244029076,
+            "f1-score": 0.9980496684436354,
+            "support": 3852.0
+        },
+        "PULSED_Airborne-range": {
+            "precision": 0.9989607690309171,
+            "recall": 0.9981827622014537,
+            "f1-score": 0.998571614076094,
+            "support": 3852.0
+        },
+        "PULSED_Ground mapping": {
+            "precision": 0.9968928016571724,
+            "recall": 0.9997403271877434,
+            "f1-score": 0.9983145339037988,
+            "support": 3851.0
+        },
+        "accuracy": 0.9622663281790907,
+        "macro avg": {
+            "precision": 0.9584820994951818,
+            "recall": 0.9720850679728652,
+            "f1-score": 0.964850797932718,
+            "support": 34664.0
+        },
+        "weighted avg": {
+            "precision": 0.9639582624819415,
+            "recall": 0.9622663281790907,
+            "f1-score": 0.9625983989270763,
+            "support": 34664.0
+        }
+    },
+    "history": "<keras.src.callbacks.history.History object at 0x13c0820b0>",
+    "execution_time": 167.8008210659027,
+    "model_path": "results/models/final_model.h5",
+    "class_names": [
+        "AM_combined",
+        "BPSK_SATCOM",
+        "FMCW_Radar Altimeter",
+        "PULSED_Air-Ground-MTI",
+        "PULSED_Airborne-detection",
+        "PULSED_Airborne-range",
+        "PULSED_Ground mapping"
+    ]
+}
